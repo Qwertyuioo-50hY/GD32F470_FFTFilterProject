@@ -1,0 +1,14 @@
+{
+    arm_llvm = {
+        showmenu = true,
+        __sourceinfo_showmenu = { },
+        __scriptdir = [[D:\Embeded_Project\GD32F470_Project\GD32_FFTFilter]],
+        __sourceinfo_default = {
+            ["E:/Tools/ARM_LLVM"] = {
+                file = [[.\xmake.lua]],
+                line = 11
+            }
+        },
+        default = "E:/Tools/ARM_LLVM"
+    }
+}

@@ -1,0 +1,50 @@
+{
+    ["tool_target_GD32_FFTFilter_cross_cortex-m4_cc"] = {
+        toolname = "clang",
+        toolchain_info = {
+            cachekey = "arm-clang_arch_cortex-m4_plat_cross",
+            arch = "cortex-m4",
+            plat = "cross",
+            name = "arm-clang"
+        },
+        program = [[e:\tools\arm_llvm\bin\clang.exe]]
+    },
+    ["tool_target_GD32_FFTFilter_cross_cortex-m4_ld"] = {
+        toolname = "clang",
+        toolchain_info = {
+            cachekey = "arm-clang_arch_cortex-m4_plat_cross",
+            arch = "cortex-m4",
+            plat = "cross",
+            name = "arm-clang"
+        },
+        program = [[e:\tools\arm_llvm\bin\clang.exe]]
+    },
+    ["cross_arch_cortex-m4_plat_cross"] = {
+        __checked = false,
+        arch = "cortex-m4",
+        plat = "cross",
+        __global = true
+    },
+    ["arm-clang_arch_cortex-m4_plat_cross"] = {
+        __checked = true,
+        arch = "cortex-m4",
+        plat = "cross",
+        __global = true
+    },
+    ["envs_arch_cortex-m4_plat_cross"] = {
+        __checked = false,
+        arch = "cortex-m4",
+        plat = "cross",
+        __global = true
+    },
+    ["tool_target_GD32_FFTFilter_cross_cortex-m4_as"] = {
+        toolname = "clang",
+        toolchain_info = {
+            cachekey = "arm-clang_arch_cortex-m4_plat_cross",
+            arch = "cortex-m4",
+            plat = "cross",
+            name = "arm-clang"
+        },
+        program = [[e:\tools\arm_llvm\bin\clang.exe]]
+    }
+}

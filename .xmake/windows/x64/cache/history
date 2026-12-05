@@ -1,0 +1,16 @@
+{
+    cmdlines = {
+        "xmake -r",
+        "xmake f -c -y",
+        "xmake -r -j 2",
+        "xmake f -c -y",
+        "xmake -j 2",
+        "xmake -j 2",
+        "xmake -j 2",
+        "xmake -j 2",
+        "xmake -j 2",
+        "xmake -j 2",
+        "xmake -j 2",
+        "xmake -j 2"
+    }
+}
